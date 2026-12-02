@@ -5,8 +5,152 @@
     <link>https://vellum.delivery</link>
     <description>Package updates for reMarkable Paper Pure</description>
     <language>en-us</language>
-    <lastBuildDate>2026-12-01T23:37:30Z</lastBuildDate>
+    <lastBuildDate>2026-12-02T04:57:09Z</lastBuildDate>
     <atom:link href="https://packages.vellum.delivery/feeds/rmppure.rss" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>standalone-rm-sync 0.1-r2</title>
+      <link>https://vellum.delivery/</link>
+      <description><![CDATA[Make the rm-sync service run standalone<br/>Devices: rm1, rm2, rmpp, rmppm, rmppmove, rmppure<br/>OS: 3.28 - 3.29.1]]></description>
+      <author>vellum-dev</author>
+      <category>fixes</category>
+      <pubDate>2026-12-02T04:55:33Z</pubDate>
+      <guid isPermaLink="false">standalone-rm-sync-0.1-r2</guid>
+    </item>
+    <item>
+      <title>oxide-xovi 3.4-r0</title>
+      <link>https://oxide.eeems.codes</link>
+      <description><![CDATA[Xovi application registration for oxide<br/>Devices: rm1, rm2, rmpp, rmppm, rmppmove, rmppure]]></description>
+      <author>Eeems-Org</author>
+      <category>framework</category>
+      <pubDate>2026-12-02T04:55:19Z</pubDate>
+      <guid isPermaLink="false">oxide-xovi-3.4-r0</guid>
+    </item>
+    <item>
+      <title>oxide-utils 3.4-r0</title>
+      <link>https://oxide.eeems.codes</link>
+      <description><![CDATA[Command line tools for Oxide<br/>Devices: rm1, rm2, rmpp, rmppm, rmppmove, rmppure]]></description>
+      <author>Eeems-Org</author>
+      <category>utilities</category>
+      <pubDate>2026-12-02T04:55:18Z</pubDate>
+      <guid isPermaLink="false">oxide-utils-3.4-r0</guid>
+    </item>
+    <item>
+      <title>oxide-tests 3.4-r0</title>
+      <link>https://oxide.eeems.codes</link>
+      <description><![CDATA[Automated tests for oxide<br/>Devices: rm1, rm2, rmpp, rmppm, rmppmove, rmppure]]></description>
+      <author>Eeems-Org</author>
+      <category>framework</category>
+      <pubDate>2026-12-02T04:55:17Z</pubDate>
+      <guid isPermaLink="false">oxide-tests-3.4-r0</guid>
+    </item>
+    <item>
+      <title>oxide-extra 3.4-r0</title>
+      <link>https://oxide.eeems.codes</link>
+      <description><![CDATA[Extra applications for oxide<br/>Devices: rm1, rm2, rmpp, rmppm, rmppmove, rmppure]]></description>
+      <author>Eeems-Org</author>
+      <category>apps</category>
+      <pubDate>2026-12-02T04:55:17Z</pubDate>
+      <guid isPermaLink="false">oxide-extra-3.4-r0</guid>
+    </item>
+    <item>
+      <title>oxide-display-dev 3.4-r0</title>
+      <link>https://oxide.eeems.codes</link>
+      <description><![CDATA[Oxide display server<br/>Devices: rm1, rm2, rmpp, rmppm, rmppmove, rmppure]]></description>
+      <author>Eeems-Org</author>
+      <category>development</category>
+      <pubDate>2026-12-02T04:55:16Z</pubDate>
+      <guid isPermaLink="false">oxide-display-dev-3.4-r0</guid>
+    </item>
+    <item>
+      <title>oxide-display 3.4-r0</title>
+      <link>https://oxide.eeems.codes</link>
+      <description><![CDATA[Oxide display server<br/>Devices: rm1, rm2, rmpp, rmppm, rmppmove, rmppure<br/>OS: 3.28.0.172 - 3.29.1]]></description>
+      <author>Eeems-Org</author>
+      <category>framework</category>
+      <pubDate>2026-12-02T04:55:15Z</pubDate>
+      <guid isPermaLink="false">oxide-display-3.4-r0</guid>
+    </item>
+    <item>
+      <title>oxide 3.4-r0</title>
+      <link>https://oxide.eeems.codes</link>
+      <description><![CDATA[Launcher application<br/>Devices: rm1, rm2, rmpp, rmppm, rmppmove, rmppure]]></description>
+      <author>Eeems-Org</author>
+      <category>launchers</category>
+      <pubDate>2026-12-02T04:55:15Z</pubDate>
+      <guid isPermaLink="false">oxide-3.4-r0</guid>
+    </item>
+    <item>
+      <title>lockscreen_hook 3.4-r0</title>
+      <link>https://oxide.eeems.codes</link>
+      <description><![CDATA[Run scripts after unlock<br/>Devices: rm1, rm2, rmpp, rmppm, rmppmove, rmppure<br/>OS: 3.27.1.0 - 3.29.1]]></description>
+      <author>Eeems-Org</author>
+      <category>framework</category>
+      <pubDate>2026-12-02T04:55:11Z</pubDate>
+      <guid isPermaLink="false">lockscreen_hook-3.4-r0</guid>
+    </item>
+    <item>
+      <title>liboxide-dev 3.4-r0</title>
+      <link>https://oxide.eeems.codes</link>
+      <description><![CDATA[Shared library for oxide applications<br/>Devices: rm1, rm2, rmpp, rmppm, rmppmove, rmppure]]></description>
+      <author>Eeems-Org</author>
+      <category>development</category>
+      <pubDate>2026-12-02T04:55:10Z</pubDate>
+      <guid isPermaLink="false">liboxide-dev-3.4-r0</guid>
+    </item>
+    <item>
+      <title>liboxide 3.4-r0</title>
+      <link>https://oxide.eeems.codes</link>
+      <description><![CDATA[Shared library for oxide applications<br/>Devices: rm1, rm2, rmpp, rmppm, rmppmove, rmppure]]></description>
+      <author>Eeems-Org</author>
+      <category>framework</category>
+      <pubDate>2026-12-02T04:55:09Z</pubDate>
+      <guid isPermaLink="false">liboxide-3.4-r0</guid>
+    </item>
+    <item>
+      <title>libghostty-vt-dev 1.0.1-r0</title>
+      <link>https://oxide.eeems.codes</link>
+      <description><![CDATA[Development files for libghostty-vt<br/>Devices: rm1, rm2, rmpp, rmppm, rmppmove, rmppure]]></description>
+      <author>Eeems-Org</author>
+      <category>development</category>
+      <pubDate>2026-12-02T04:55:08Z</pubDate>
+      <guid isPermaLink="false">libghostty-vt-dev-1.0.1-r0</guid>
+    </item>
+    <item>
+      <title>launcherctl-oxide 3.4-r0</title>
+      <link>https://oxide.eeems.codes</link>
+      <description><![CDATA[Launcherctl configuration for oxide<br/>Devices: rm1, rm2, rmpp, rmppm, rmppmove, rmppure]]></description>
+      <author>Eeems-Org</author>
+      <category>utilities</category>
+      <pubDate>2026-12-02T04:55:08Z</pubDate>
+      <guid isPermaLink="false">launcherctl-oxide-3.4-r0</guid>
+    </item>
+    <item>
+      <title>launcherctl 3.4-r0</title>
+      <link>https://oxide.eeems.codes</link>
+      <description><![CDATA[Manage your installed launcher<br/>Devices: rm1, rm2, rmpp, rmppm, rmppmove, rmppure]]></description>
+      <author>Eeems-Org</author>
+      <category>utilities</category>
+      <pubDate>2026-12-02T04:55:07Z</pubDate>
+      <guid isPermaLink="false">launcherctl-3.4-r0</guid>
+    </item>
+    <item>
+      <title>inject_evdev 3.4-r0</title>
+      <link>https://oxide.eeems.codes</link>
+      <description><![CDATA[Inject input events<br/>Devices: rm1, rm2, rmpp, rmppm, rmppmove, rmppure]]></description>
+      <author>Eeems-Org</author>
+      <category>utilities</category>
+      <pubDate>2026-12-02T04:55:05Z</pubDate>
+      <guid isPermaLink="false">inject_evdev-3.4-r0</guid>
+    </item>
+    <item>
+      <title>fbinfo 3.4-r0</title>
+      <link>https://oxide.eeems.codes</link>
+      <description><![CDATA[Print out framebuffer info<br/>Devices: rm1, rm2, rmpp, rmppm, rmppmove, rmppure]]></description>
+      <author>Eeems-Org</author>
+      <category>utilities</category>
+      <pubDate>2026-12-02T04:54:50Z</pubDate>
+      <guid isPermaLink="false">fbinfo-3.4-r0</guid>
+    </item>
     <item>
       <title>vellum 0.3.3-r0</title>
       <link>https://github.com/vellum-dev/vellum-cli</link>
@@ -627,15 +771,6 @@
       <category>utilities</category>
       <pubDate>2026-11-17T23:00:08Z</pubDate>
       <guid isPermaLink="false">starship-1.24.2-r4</guid>
-    </item>
-    <item>
-      <title>standalone-rm-sync 0.1-r1</title>
-      <link>https://vellum.delivery/</link>
-      <description><![CDATA[Make the rm-sync service run standalone<br/>Devices: rm1, rm2, rmpp, rmppm, rmppmove, rmppure<br/>OS: 3.28 - 3.29]]></description>
-      <author>vellum-dev</author>
-      <category>fixes</category>
-      <pubDate>2026-11-17T23:00:08Z</pubDate>
-      <guid isPermaLink="false">standalone-rm-sync-0.1-r1</guid>
     </item>
     <item>
       <title>sort-templates-recent 1.0.0-r3</title>
