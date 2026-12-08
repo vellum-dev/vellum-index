@@ -30682,12 +30682,12 @@
         "auto_install": false,
         "released": "2026-08-11T04:43:18Z",
         "origin": "vnsee-qtfb",
-        "readmeurl": "https://raw.githubusercontent.com/asivery/vnsee/704af75bb5f053f052683d2db8d5ddfe4f50a7d2/README.md",
+        "readmeurl": "https://raw.githubusercontent.com/asivery/vnsee/5b220964df149943a7a2e5033feab4a1eae9321d/README.md",
         "donateurl": null,
         "changelogurl": null,
         "first_released": "2026-01-28T23:03:00Z"
       },
-      "1.1.1-r1": {
+      "1.1.1-r2": {
         "pkgdesc": "VNC client for the reMarkable tablet allowing you to use the device as a second screen",
         "upstream_author": "asivery",
         "maintainer": "Interloper <45214659+0xdeb7ef@users.noreply.github.com>",
@@ -30718,9 +30718,9 @@
         ],
         "modifies_system": false,
         "auto_install": false,
-        "released": "2026-11-17T23:00:15Z",
+        "released": "2026-12-08T02:56:47Z",
         "origin": "vnsee-qtfb",
-        "readmeurl": "https://raw.githubusercontent.com/asivery/vnsee/704af75bb5f053f052683d2db8d5ddfe4f50a7d2/README.md",
+        "readmeurl": "https://raw.githubusercontent.com/asivery/vnsee/5b220964df149943a7a2e5033feab4a1eae9321d/README.md",
         "donateurl": null,
         "changelogurl": null,
         "first_released": "2026-01-28T23:03:00Z"
@@ -30755,7 +30755,7 @@
         "auto_install": true,
         "released": "2026-02-10T23:43:13Z",
         "origin": "vnsee-qtfb",
-        "readmeurl": "https://raw.githubusercontent.com/asivery/vnsee/704af75bb5f053f052683d2db8d5ddfe4f50a7d2/README.md",
+        "readmeurl": "https://raw.githubusercontent.com/asivery/vnsee/5b220964df149943a7a2e5033feab4a1eae9321d/README.md",
         "donateurl": null,
         "changelogurl": null,
         "first_released": "2026-01-28T23:03:00Z"
@@ -30790,7 +30790,7 @@
         "auto_install": true,
         "released": "2026-02-10T23:43:13Z",
         "origin": "vnsee-qtfb",
-        "readmeurl": "https://raw.githubusercontent.com/asivery/vnsee/704af75bb5f053f052683d2db8d5ddfe4f50a7d2/README.md",
+        "readmeurl": "https://raw.githubusercontent.com/asivery/vnsee/5b220964df149943a7a2e5033feab4a1eae9321d/README.md",
         "donateurl": null,
         "changelogurl": null,
         "first_released": "2026-01-28T23:03:00Z"
@@ -32445,7 +32445,7 @@
         "auto_install": true,
         "released": "2026-02-10T23:43:22Z",
         "origin": "vnsee-qtfb",
-        "readmeurl": "https://raw.githubusercontent.com/asivery/vnsee/704af75bb5f053f052683d2db8d5ddfe4f50a7d2/README.md",
+        "readmeurl": "https://raw.githubusercontent.com/asivery/vnsee/5b220964df149943a7a2e5033feab4a1eae9321d/README.md",
         "donateurl": null,
         "changelogurl": null,
         "first_released": "2026-02-10T23:43:22Z"
@@ -32480,12 +32480,12 @@
         "auto_install": true,
         "released": "2026-02-10T23:43:22Z",
         "origin": "vnsee-qtfb",
-        "readmeurl": "https://raw.githubusercontent.com/asivery/vnsee/704af75bb5f053f052683d2db8d5ddfe4f50a7d2/README.md",
+        "readmeurl": "https://raw.githubusercontent.com/asivery/vnsee/5b220964df149943a7a2e5033feab4a1eae9321d/README.md",
         "donateurl": null,
         "changelogurl": null,
         "first_released": "2026-02-10T23:43:22Z"
       }
     }
   },
-  "generated": "2026-12-02T04:57:09Z"
+  "generated": "2026-12-08T02:58:16Z"
 }
