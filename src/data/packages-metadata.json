@@ -5628,7 +5628,7 @@
         ],
         "license": "GPL-2.0",
         "url": "https://github.com/ingatellent/xovi-qmd-extensions",
-        "status": "maintained",
+        "status": "unmaintained",
         "os_min": "3.18",
         "os_max": "3.24",
         "os_constraints": [
@@ -5678,7 +5678,7 @@
         ],
         "license": "GPL-2.0",
         "url": "https://github.com/ingatellent/xovi-qmd-extensions",
-        "status": "maintained",
+        "status": "unmaintained",
         "os_min": "3.24",
         "os_max": "3.26",
         "os_constraints": [
@@ -5730,7 +5730,7 @@
         ],
         "license": "GPL-2.0",
         "url": "https://github.com/ingatellent/xovi-qmd-extensions",
-        "status": "maintained",
+        "status": "unmaintained",
         "os_min": "3.18",
         "os_max": "3.23",
         "os_constraints": [
@@ -5780,7 +5780,7 @@
         ],
         "license": "GPL-2.0",
         "url": "https://github.com/ingatellent/xovi-qmd-extensions",
-        "status": "maintained",
+        "status": "unmaintained",
         "os_min": "3.23",
         "os_max": "3.24",
         "os_constraints": [
@@ -5830,7 +5830,7 @@
         ],
         "license": "GPL-2.0",
         "url": "https://github.com/ingatellent/xovi-qmd-extensions",
-        "status": "maintained",
+        "status": "unmaintained",
         "os_min": "3.24",
         "os_max": "3.25",
         "os_constraints": [
@@ -12790,7 +12790,7 @@
         ],
         "license": "GPL-2.0",
         "url": "https://github.com/ingatellent/xovi-qmd-extensions",
-        "status": "maintained",
+        "status": "unmaintained",
         "os_min": "3.18",
         "os_max": "3.20",
         "os_constraints": [
@@ -12841,7 +12841,7 @@
         ],
         "license": "GPL-2.0",
         "url": "https://github.com/ingatellent/xovi-qmd-extensions",
-        "status": "maintained",
+        "status": "unmaintained",
         "os_min": "3.20",
         "os_max": "3.21",
         "os_constraints": [
@@ -12892,7 +12892,7 @@
         ],
         "license": "GPL-2.0",
         "url": "https://github.com/ingatellent/xovi-qmd-extensions",
-        "status": "maintained",
+        "status": "unmaintained",
         "os_min": "3.22",
         "os_max": "3.23",
         "os_constraints": [
@@ -12943,7 +12943,7 @@
         ],
         "license": "GPL-2.0",
         "url": "https://github.com/ingatellent/xovi-qmd-extensions",
-        "status": "maintained",
+        "status": "unmaintained",
         "os_min": "3.23",
         "os_max": "3.24",
         "os_constraints": [
@@ -25175,7 +25175,7 @@
         ],
         "license": "MIT",
         "url": "https://github.com/asivery/rm-hacks-qmd",
-        "status": "maintained",
+        "status": "unmaintained",
         "os_min": "3.17",
         "os_max": "3.20",
         "os_constraints": [
@@ -25227,7 +25227,7 @@
         ],
         "license": "MIT",
         "url": "https://github.com/asivery/rm-hacks-qmd",
-        "status": "maintained",
+        "status": "unmaintained",
         "os_min": "3.20",
         "os_max": "3.22",
         "os_constraints": [
@@ -25279,7 +25279,7 @@
         ],
         "license": "MIT",
         "url": "https://github.com/asivery/rm-hacks-qmd",
-        "status": "maintained",
+        "status": "unmaintained",
         "os_min": "3.22",
         "os_max": "3.23",
         "os_constraints": [
@@ -25331,7 +25331,7 @@
         ],
         "license": "MIT",
         "url": "https://github.com/asivery/rm-hacks-qmd",
-        "status": "maintained",
+        "status": "unmaintained",
         "os_min": "3.24",
         "os_max": "3.25",
         "os_constraints": [
@@ -25383,7 +25383,7 @@
         ],
         "license": "MIT",
         "url": "https://github.com/asivery/rm-hacks-qmd",
-        "status": "maintained",
+        "status": "unmaintained",
         "os_min": "3.24",
         "os_max": "3.25",
         "os_constraints": [
@@ -31677,7 +31677,7 @@
         ],
         "license": "CC-BY-NC-ND-4.0",
         "url": "https://github.com/PepikVaio/reMarkable_Xovi_Extensions",
-        "status": "maintained",
+        "status": "unmaintained",
         "os_min": "3.24",
         "os_max": "3.25",
         "os_constraints": [
@@ -32487,5 +32487,5 @@
       }
     }
   },
-  "generated": "2026-12-08T02:58:16Z"
+  "generated": "2026-12-14T17:03:53Z"
 }
