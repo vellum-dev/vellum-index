@@ -17244,9 +17244,9 @@
         "auto_install": false,
         "released": "2026-06-19T18:30:54Z",
         "origin": "librarian",
-        "readmeurl": "https://raw.githubusercontent.com/rmitchellscott/rm-librarian/v0.4.2/README.md",
+        "readmeurl": "https://raw.githubusercontent.com/rmitchellscott/rm-librarian/v0.4.4/README.md",
         "donateurl": "https://buymeacoffee.com/rmitchellscott",
-        "changelogurl": "https://raw.githubusercontent.com/rmitchellscott/rm-librarian/5b68a00616cc99089d27d3be3ede6ea9d0fa6243/CHANGELOG.md",
+        "changelogurl": "https://raw.githubusercontent.com/rmitchellscott/rm-librarian/70fb1233e7398fcce6ebfecbaf7b330dbf00d5fc/CHANGELOG.md",
         "first_released": "2026-04-06T16:27:26Z"
       },
       "0.4.0-r0": {
@@ -17289,9 +17289,9 @@
         "auto_install": false,
         "released": "2026-06-22T19:53:35Z",
         "origin": "librarian",
-        "readmeurl": "https://raw.githubusercontent.com/rmitchellscott/rm-librarian/v0.4.2/README.md",
+        "readmeurl": "https://raw.githubusercontent.com/rmitchellscott/rm-librarian/v0.4.4/README.md",
         "donateurl": "https://buymeacoffee.com/rmitchellscott",
-        "changelogurl": "https://raw.githubusercontent.com/rmitchellscott/rm-librarian/5b68a00616cc99089d27d3be3ede6ea9d0fa6243/CHANGELOG.md",
+        "changelogurl": "https://raw.githubusercontent.com/rmitchellscott/rm-librarian/70fb1233e7398fcce6ebfecbaf7b330dbf00d5fc/CHANGELOG.md",
         "first_released": "2026-04-06T16:27:26Z"
       },
       "0.4.1-r0": {
@@ -17338,9 +17338,9 @@
         "auto_install": false,
         "released": "2026-09-02T21:12:13Z",
         "origin": "librarian",
-        "readmeurl": "https://raw.githubusercontent.com/rmitchellscott/rm-librarian/v0.4.2/README.md",
+        "readmeurl": "https://raw.githubusercontent.com/rmitchellscott/rm-librarian/v0.4.4/README.md",
         "donateurl": "https://buymeacoffee.com/rmitchellscott",
-        "changelogurl": "https://raw.githubusercontent.com/rmitchellscott/rm-librarian/5b68a00616cc99089d27d3be3ede6ea9d0fa6243/CHANGELOG.md",
+        "changelogurl": "https://raw.githubusercontent.com/rmitchellscott/rm-librarian/70fb1233e7398fcce6ebfecbaf7b330dbf00d5fc/CHANGELOG.md",
         "first_released": "2026-04-06T16:27:26Z"
       },
       "0.4.2-r1": {
@@ -17387,9 +17387,58 @@
         "auto_install": false,
         "released": "2026-11-17T22:59:53Z",
         "origin": "librarian",
-        "readmeurl": "https://raw.githubusercontent.com/rmitchellscott/rm-librarian/v0.4.2/README.md",
+        "readmeurl": "https://raw.githubusercontent.com/rmitchellscott/rm-librarian/v0.4.4/README.md",
         "donateurl": "https://buymeacoffee.com/rmitchellscott",
-        "changelogurl": "https://raw.githubusercontent.com/rmitchellscott/rm-librarian/5b68a00616cc99089d27d3be3ede6ea9d0fa6243/CHANGELOG.md",
+        "changelogurl": "https://raw.githubusercontent.com/rmitchellscott/rm-librarian/70fb1233e7398fcce6ebfecbaf7b330dbf00d5fc/CHANGELOG.md",
+        "first_released": "2026-04-06T16:27:26Z"
+      },
+      "0.4.4-r0": {
+        "pkgdesc": "Document library management extension",
+        "upstream_author": "rmitchellscott",
+        "maintainer": "Mitchell Scott <mitchell@scottlabs.io>",
+        "categories": [
+          "framework"
+        ],
+        "license": "GPL-3.0-or-later",
+        "url": "https://github.com/rmitchellscott/rm-librarian",
+        "status": "maintained",
+        "os_min": "3.29",
+        "os_max": "3.31",
+        "os_constraints": [
+          {
+            "version": "3.29",
+            "operator": ">="
+          },
+          {
+            "version": "3.31",
+            "operator": "<"
+          }
+        ],
+        "devices": [
+          "rm1",
+          "rm2",
+          "rmpp",
+          "rmppm",
+          "rmppmove",
+          "rmppure"
+        ],
+        "depends": [
+          "xovi-message-broker>=18",
+          "xovi-message-broker<20"
+        ],
+        "conflicts": [],
+        "provides": [],
+        "arch": [
+          "aarch64",
+          "armv7"
+        ],
+        "modifies_system": false,
+        "auto_install": false,
+        "released": "2026-12-15T15:10:02Z",
+        "origin": "librarian",
+        "readmeurl": "https://raw.githubusercontent.com/rmitchellscott/rm-librarian/v0.4.4/README.md",
+        "donateurl": "https://buymeacoffee.com/rmitchellscott",
+        "changelogurl": "https://raw.githubusercontent.com/rmitchellscott/rm-librarian/70fb1233e7398fcce6ebfecbaf7b330dbf00d5fc/CHANGELOG.md",
         "first_released": "2026-04-06T16:27:26Z"
       }
     },
@@ -32538,5 +32587,5 @@
       }
     }
   },
-  "generated": "2026-12-14T23:01:34Z"
+  "generated": "2026-12-15T15:11:38Z"
 }
