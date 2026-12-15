@@ -5,8 +5,35 @@
     <link>https://vellum.delivery</link>
     <description>Package updates for reMarkable 2</description>
     <language>en-us</language>
-    <lastBuildDate>2026-12-15T15:11:38Z</lastBuildDate>
+    <lastBuildDate>2026-12-15T23:01:46Z</lastBuildDate>
     <atom:link href="https://packages.vellum.delivery/feeds/rm2.rss" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>rm-stylus 0.3.0-r7</title>
+      <link>https://github.com/rmitchellscott/rm-stylus</link>
+      <description><![CDATA[Xovi extension that exposes stylus button events as a QML type.<br/>Devices: rm1, rm2, rmpp, rmppm, rmppmove, rmppure]]></description>
+      <author>rmitchellscott</author>
+      <category>framework</category>
+      <pubDate>2026-12-15T23:00:28Z</pubDate>
+      <guid isPermaLink="false">rm-stylus-0.3.0-r7</guid>
+    </item>
+    <item>
+      <title>fix-ligature-text 0.1.0-r3</title>
+      <link>https://github.com/rmitchellscott/rm-fix-ligature-text</link>
+      <description><![CDATA[Fix the text behind ligatures in generated PDFs so selecting, searching and exporting keeps every letter.<br/>Devices: rm1, rm2, rmpp, rmppm, rmppmove, rmppure<br/>OS: 3.29 - 3.30]]></description>
+      <author>rmitchellscott</author>
+      <category>fixes</category>
+      <pubDate>2026-12-15T22:59:58Z</pubDate>
+      <guid isPermaLink="false">fix-ligature-text-0.1.0-r3</guid>
+    </item>
+    <item>
+      <title>fix-ebook-links 0.1.0-r3</title>
+      <link>https://github.com/rmitchellscott/rm-fix-ebook-links</link>
+      <description><![CDATA[Make links inside ebooks work: printed tables of contents, footnotes and cross-references.<br/>Devices: rm1, rm2, rmpp, rmppm, rmppmove, rmppure<br/>OS: 3.29 - 3.30]]></description>
+      <author>rmitchellscott</author>
+      <category>fixes</category>
+      <pubDate>2026-12-15T22:59:58Z</pubDate>
+      <guid isPermaLink="false">fix-ebook-links-0.1.0-r3</guid>
+    </item>
     <item>
       <title>librarian 0.4.4-r0</title>
       <link>https://github.com/rmitchellscott/rm-librarian</link>
@@ -971,15 +998,6 @@
       <guid isPermaLink="false">rm-version-switcher-1.1.0-r1</guid>
     </item>
     <item>
-      <title>rm-stylus 0.3.0-r6</title>
-      <link>https://github.com/rmitchellscott/rm-stylus</link>
-      <description><![CDATA[Xovi extension that exposes stylus button events as a QML type.<br/>Devices: rm1, rm2, rmpp, rmppm, rmppmove, rmppure]]></description>
-      <author>rmitchellscott</author>
-      <category>framework</category>
-      <pubDate>2026-11-17T23:00:05Z</pubDate>
-      <guid isPermaLink="false">rm-stylus-0.3.0-r6</guid>
-    </item>
-    <item>
       <title>rm-shot 1.2.0-r1</title>
       <link>https://github.com/rmitchellscott/rm-shot</link>
       <description><![CDATA[Screenshot extension for xovi framework<br/>Devices: rm1, rm2, rmpp, rmppm, rmppmove, rmppure]]></description>
@@ -1824,24 +1842,6 @@
       <category>fixes, ui</category>
       <pubDate>2026-11-17T22:59:41Z</pubDate>
       <guid isPermaLink="false">fix-page-number-on-slider-1.0.1-r7</guid>
-    </item>
-    <item>
-      <title>fix-ligature-text 0.1.0-r2</title>
-      <link>https://github.com/rmitchellscott/rm-fix-ligature-text</link>
-      <description><![CDATA[Fix the text behind ligatures in generated PDFs so selecting, searching and exporting keeps every letter.<br/>Devices: rm1, rm2, rmpp, rmppm, rmppmove, rmppure<br/>OS: 3.29 - 3.30]]></description>
-      <author>rmitchellscott</author>
-      <category>fixes</category>
-      <pubDate>2026-11-17T22:59:41Z</pubDate>
-      <guid isPermaLink="false">fix-ligature-text-0.1.0-r2</guid>
-    </item>
-    <item>
-      <title>fix-ebook-links 0.1.0-r2</title>
-      <link>https://github.com/rmitchellscott/rm-fix-ebook-links</link>
-      <description><![CDATA[Make links inside ebooks work: printed tables of contents, footnotes and cross-references.<br/>Devices: rm1, rm2, rmpp, rmppm, rmppmove, rmppure<br/>OS: 3.29 - 3.30]]></description>
-      <author>rmitchellscott</author>
-      <category>fixes</category>
-      <pubDate>2026-11-17T22:59:41Z</pubDate>
-      <guid isPermaLink="false">fix-ebook-links-0.1.0-r2</guid>
     </item>
     <item>
       <title>fix-custom-fit 1.0.2-r1</title>
