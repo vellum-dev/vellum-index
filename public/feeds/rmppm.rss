@@ -5,8 +5,53 @@
     <link>https://vellum.delivery</link>
     <description>Package updates for reMarkable Paper Pro Move</description>
     <language>en-us</language>
-    <lastBuildDate>2026-12-15T23:01:46Z</lastBuildDate>
+    <lastBuildDate>2026-12-16T21:42:19Z</lastBuildDate>
     <atom:link href="https://packages.vellum.delivery/feeds/rmppm.rss" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>uncompress-dock 1.1.1-r0</title>
+      <link>https://github.com/NohamR/xovi-qmd-extensions</link>
+      <description><![CDATA[Replaces the More menu in the document dock with dedicated notebook, folder, and quick sheet buttons.<br/>Devices: rm1, rm2, rmpp, rmppm, rmppmove, rmppure<br/>OS: 3.28 - 3.30]]></description>
+      <author>NohamR</author>
+      <category>ui</category>
+      <pubDate>2026-12-16T21:41:02Z</pubDate>
+      <guid isPermaLink="false">uncompress-dock-1.1.1-r0</guid>
+    </item>
+    <item>
+      <title>sidebar-clock 1.1.1-r0</title>
+      <link>https://github.com/NohamR/xovi-qmd-extensions</link>
+      <description><![CDATA[Adds a live clock to the library sidebar; tap the entry to toggle seconds display.<br/>Devices: rm1, rm2, rmpp, rmppm, rmppmove, rmppure<br/>OS: 3.28 - 3.30]]></description>
+      <author>NohamR</author>
+      <category>ui</category>
+      <pubDate>2026-12-16T21:40:56Z</pubDate>
+      <guid isPermaLink="false">sidebar-clock-1.1.1-r0</guid>
+    </item>
+    <item>
+      <title>quicksettings-timer 1.0.0-r2</title>
+      <link>https://github.com/NohamR/xovi-qmd-extensions</link>
+      <description><![CDATA[Adds a countdown timer and stopwatch to the quick settings panel.<br/>Devices: rm1, rm2, rmpp, rmppm, rmppmove, rmppure<br/>OS: 3.24 - 3.30]]></description>
+      <author>NohamR</author>
+      <category>ui</category>
+      <pubDate>2026-12-16T21:40:49Z</pubDate>
+      <guid isPermaLink="false">quicksettings-timer-1.0.0-r2</guid>
+    </item>
+    <item>
+      <title>convert-to-text-remover 1.2.1-r0</title>
+      <link>https://github.com/NohamR/xovi-qmd-extensions</link>
+      <description><![CDATA[Removes the Convert to text option from selection menus and the toolbar.<br/>Devices: rm1, rm2, rmpp, rmppm, rmppmove, rmppure<br/>OS: 3.28 - 3.30]]></description>
+      <author>NohamR</author>
+      <category>ui</category>
+      <pubDate>2026-12-16T21:40:11Z</pubDate>
+      <guid isPermaLink="false">convert-to-text-remover-1.2.1-r0</guid>
+    </item>
+    <item>
+      <title>battery-percentage 1.0.1-r0</title>
+      <link>https://github.com/NohamR/xovi-qmd-extensions</link>
+      <description><![CDATA[Shows the battery percentage next to the battery icon in the main view header.<br/>Devices: rm1, rm2, rmpp, rmppm, rmppmove, rmppure<br/>OS: 3.29 - 3.30]]></description>
+      <author>NohamR</author>
+      <category>ui</category>
+      <pubDate>2026-12-16T21:40:08Z</pubDate>
+      <guid isPermaLink="false">battery-percentage-1.0.1-r0</guid>
+    </item>
     <item>
       <title>rm-stylus 0.3.0-r7</title>
       <link>https://github.com/rmitchellscott/rm-stylus</link>
@@ -1068,15 +1113,6 @@
       <category>ui</category>
       <pubDate>2026-11-17T23:00:03Z</pubDate>
       <guid isPermaLink="false">quicksheet-use-template-1.0.1-r7</guid>
-    </item>
-    <item>
-      <title>quicksettings-timer 1.0.0-r1</title>
-      <link>https://github.com/NohamR/xovi-qmd-extensions</link>
-      <description><![CDATA[Adds a countdown timer and stopwatch to the quick settings panel.<br/>Devices: rm1, rm2, rmpp, rmppm, rmppmove, rmppure<br/>OS: 3.24 - 3.28]]></description>
-      <author>NohamR</author>
-      <category>ui</category>
-      <pubDate>2026-11-17T23:00:02Z</pubDate>
-      <guid isPermaLink="false">quicksettings-timer-1.0.0-r1</guid>
     </item>
     <item>
       <title>quicksettings-screenshot 2.0.0-r9</title>

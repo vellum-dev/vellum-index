@@ -1203,7 +1203,55 @@
         "auto_install": false,
         "released": "2026-11-17T22:59:32Z",
         "origin": "battery-percentage",
-        "readmeurl": "https://raw.githubusercontent.com/NohamR/xovi-qmd-extensions/86e43a4d8d26c49abcc81f149245ff1f52961124/README.md",
+        "readmeurl": "https://raw.githubusercontent.com/NohamR/xovi-qmd-extensions/1325cde71ed692f33b0d5d7518f0a0b32e6b4c58/README.md",
+        "donateurl": null,
+        "changelogurl": null,
+        "first_released": "2026-07-01T22:40:22Z"
+      },
+      "1.0.1-r0": {
+        "pkgdesc": "Shows the battery percentage next to the battery icon in the main view header.",
+        "upstream_author": "NohamR",
+        "maintainer": "NohamR <noham@noh.am>",
+        "categories": [
+          "ui"
+        ],
+        "license": "MIT",
+        "url": "https://github.com/NohamR/xovi-qmd-extensions",
+        "status": "maintained",
+        "os_min": "3.29",
+        "os_max": "3.30",
+        "os_constraints": [
+          {
+            "version": "3.29",
+            "operator": ">="
+          },
+          {
+            "version": "3.30",
+            "operator": "<"
+          }
+        ],
+        "devices": [
+          "rm1",
+          "rm2",
+          "rmpp",
+          "rmppm",
+          "rmppmove",
+          "rmppure"
+        ],
+        "depends": [
+          "qt-resource-rebuilder"
+        ],
+        "conflicts": [],
+        "provides": [],
+        "arch": [
+          "aarch64",
+          "armv7"
+        ],
+        "modifies_system": false,
+        "auto_install": false,
+        "released": "2026-12-16T21:40:08Z",
+        "origin": "battery-percentage",
+        "readmeurl": "https://raw.githubusercontent.com/NohamR/xovi-qmd-extensions/1325cde71ed692f33b0d5d7518f0a0b32e6b4c58/README.md",
         "donateurl": null,
         "changelogurl": null,
         "first_released": "2026-07-01T22:40:22Z"
@@ -3134,7 +3182,7 @@
         "auto_install": false,
         "released": "2026-05-11T05:29:32Z",
         "origin": "convert-to-text-remover",
-        "readmeurl": "https://raw.githubusercontent.com/NohamR/xovi-qmd-extensions/8ddf166f0151a55329dd0c1bb9804b23a03db95f/README.md",
+        "readmeurl": "https://raw.githubusercontent.com/NohamR/xovi-qmd-extensions/1325cde71ed692f33b0d5d7518f0a0b32e6b4c58/README.md",
         "donateurl": null,
         "changelogurl": null,
         "first_released": "2026-04-02T17:44:57Z"
@@ -3187,7 +3235,7 @@
         "auto_install": false,
         "released": "2026-07-16T23:06:34Z",
         "origin": "convert-to-text-remover",
-        "readmeurl": "https://raw.githubusercontent.com/NohamR/xovi-qmd-extensions/8ddf166f0151a55329dd0c1bb9804b23a03db95f/README.md",
+        "readmeurl": "https://raw.githubusercontent.com/NohamR/xovi-qmd-extensions/1325cde71ed692f33b0d5d7518f0a0b32e6b4c58/README.md",
         "donateurl": null,
         "changelogurl": null,
         "first_released": "2026-04-02T17:44:57Z"
@@ -3238,7 +3286,58 @@
         "auto_install": false,
         "released": "2026-11-17T22:59:35Z",
         "origin": "convert-to-text-remover",
-        "readmeurl": "https://raw.githubusercontent.com/NohamR/xovi-qmd-extensions/8ddf166f0151a55329dd0c1bb9804b23a03db95f/README.md",
+        "readmeurl": "https://raw.githubusercontent.com/NohamR/xovi-qmd-extensions/1325cde71ed692f33b0d5d7518f0a0b32e6b4c58/README.md",
+        "donateurl": null,
+        "changelogurl": null,
+        "first_released": "2026-04-02T17:44:57Z"
+      },
+      "1.2.1-r0": {
+        "pkgdesc": "Removes the Convert to text option from selection menus and the toolbar.",
+        "upstream_author": "NohamR",
+        "maintainer": "NohamR <noham@noh.am>",
+        "categories": [
+          "ui"
+        ],
+        "license": "MIT",
+        "url": "https://github.com/NohamR/xovi-qmd-extensions",
+        "status": "maintained",
+        "os_min": "3.28",
+        "os_max": "3.30",
+        "os_constraints": [
+          {
+            "version": "3.28",
+            "operator": ">="
+          },
+          {
+            "version": "3.30",
+            "operator": "<"
+          }
+        ],
+        "devices": [
+          "rm1",
+          "rm2",
+          "rmpp",
+          "rmppm",
+          "rmppmove",
+          "rmppure"
+        ],
+        "depends": [
+          "qt-resource-rebuilder"
+        ],
+        "conflicts": [
+          "retaskable-capture",
+          "saver-remarkable-capture"
+        ],
+        "provides": [],
+        "arch": [
+          "aarch64",
+          "armv7"
+        ],
+        "modifies_system": false,
+        "auto_install": false,
+        "released": "2026-12-16T21:40:11Z",
+        "origin": "convert-to-text-remover",
+        "readmeurl": "https://raw.githubusercontent.com/NohamR/xovi-qmd-extensions/1325cde71ed692f33b0d5d7518f0a0b32e6b4c58/README.md",
         "donateurl": null,
         "changelogurl": null,
         "first_released": "2026-04-02T17:44:57Z"
@@ -23459,7 +23558,7 @@
       }
     },
     "quicksettings-timer": {
-      "1.0.0-r1": {
+      "1.0.0-r2": {
         "pkgdesc": "Adds a countdown timer and stopwatch to the quick settings panel.",
         "upstream_author": "NohamR",
         "maintainer": "NohamR <noham@noh.am>",
@@ -23470,14 +23569,14 @@
         "url": "https://github.com/NohamR/xovi-qmd-extensions",
         "status": "maintained",
         "os_min": "3.24",
-        "os_max": "3.28",
+        "os_max": "3.30",
         "os_constraints": [
           {
             "version": "3.24",
             "operator": ">="
           },
           {
-            "version": "3.28",
+            "version": "3.30",
             "operator": "<"
           }
         ],
@@ -23500,9 +23599,9 @@
         ],
         "modifies_system": false,
         "auto_install": false,
-        "released": "2026-11-17T23:00:02Z",
+        "released": "2026-12-16T21:40:49Z",
         "origin": "quicksettings-timer",
-        "readmeurl": "https://raw.githubusercontent.com/NohamR/xovi-qmd-extensions/404c970f3602a970e899fe150245826552d5614d/README.md",
+        "readmeurl": "https://raw.githubusercontent.com/NohamR/xovi-qmd-extensions/1325cde71ed692f33b0d5d7518f0a0b32e6b4c58/README.md",
         "donateurl": null,
         "changelogurl": null,
         "first_released": "2026-07-06T22:17:15Z"
@@ -26922,7 +27021,7 @@
         "auto_install": false,
         "released": "2026-05-11T05:29:47Z",
         "origin": "sidebar-clock",
-        "readmeurl": "https://raw.githubusercontent.com/NohamR/xovi-qmd-extensions/28fe82a3bca3f13b3834d73755f85b12448190ea/README.md",
+        "readmeurl": "https://raw.githubusercontent.com/NohamR/xovi-qmd-extensions/1325cde71ed692f33b0d5d7518f0a0b32e6b4c58/README.md",
         "donateurl": null,
         "changelogurl": null,
         "first_released": "2026-04-02T17:44:59Z"
@@ -26970,7 +27069,55 @@
         "auto_install": false,
         "released": "2026-11-17T23:00:08Z",
         "origin": "sidebar-clock",
-        "readmeurl": "https://raw.githubusercontent.com/NohamR/xovi-qmd-extensions/28fe82a3bca3f13b3834d73755f85b12448190ea/README.md",
+        "readmeurl": "https://raw.githubusercontent.com/NohamR/xovi-qmd-extensions/1325cde71ed692f33b0d5d7518f0a0b32e6b4c58/README.md",
+        "donateurl": null,
+        "changelogurl": null,
+        "first_released": "2026-04-02T17:44:59Z"
+      },
+      "1.1.1-r0": {
+        "pkgdesc": "Adds a live clock to the library sidebar; tap the entry to toggle seconds display.",
+        "upstream_author": "NohamR",
+        "maintainer": "NohamR <noham@noh.am>",
+        "categories": [
+          "ui"
+        ],
+        "license": "MIT",
+        "url": "https://github.com/NohamR/xovi-qmd-extensions",
+        "status": "maintained",
+        "os_min": "3.28",
+        "os_max": "3.30",
+        "os_constraints": [
+          {
+            "version": "3.28",
+            "operator": ">="
+          },
+          {
+            "version": "3.30",
+            "operator": "<"
+          }
+        ],
+        "devices": [
+          "rm1",
+          "rm2",
+          "rmpp",
+          "rmppm",
+          "rmppmove",
+          "rmppure"
+        ],
+        "depends": [
+          "qt-resource-rebuilder"
+        ],
+        "conflicts": [],
+        "provides": [],
+        "arch": [
+          "aarch64",
+          "armv7"
+        ],
+        "modifies_system": false,
+        "auto_install": false,
+        "released": "2026-12-16T21:40:56Z",
+        "origin": "sidebar-clock",
+        "readmeurl": "https://raw.githubusercontent.com/NohamR/xovi-qmd-extensions/1325cde71ed692f33b0d5d7518f0a0b32e6b4c58/README.md",
         "donateurl": null,
         "changelogurl": null,
         "first_released": "2026-04-02T17:44:59Z"
@@ -29763,7 +29910,7 @@
         "auto_install": false,
         "released": "2026-05-11T05:29:49Z",
         "origin": "uncompress-dock",
-        "readmeurl": "https://raw.githubusercontent.com/NohamR/xovi-qmd-extensions/86e43a4d8d26c49abcc81f149245ff1f52961124/README.md",
+        "readmeurl": "https://raw.githubusercontent.com/NohamR/xovi-qmd-extensions/1325cde71ed692f33b0d5d7518f0a0b32e6b4c58/README.md",
         "donateurl": null,
         "changelogurl": null,
         "first_released": "2026-04-02T17:45:00Z"
@@ -29811,7 +29958,55 @@
         "auto_install": false,
         "released": "2026-11-17T23:00:13Z",
         "origin": "uncompress-dock",
-        "readmeurl": "https://raw.githubusercontent.com/NohamR/xovi-qmd-extensions/86e43a4d8d26c49abcc81f149245ff1f52961124/README.md",
+        "readmeurl": "https://raw.githubusercontent.com/NohamR/xovi-qmd-extensions/1325cde71ed692f33b0d5d7518f0a0b32e6b4c58/README.md",
+        "donateurl": null,
+        "changelogurl": null,
+        "first_released": "2026-04-02T17:45:00Z"
+      },
+      "1.1.1-r0": {
+        "pkgdesc": "Replaces the More menu in the document dock with dedicated notebook, folder, and quick sheet buttons.",
+        "upstream_author": "NohamR",
+        "maintainer": "NohamR <noham@noh.am>",
+        "categories": [
+          "ui"
+        ],
+        "license": "MIT",
+        "url": "https://github.com/NohamR/xovi-qmd-extensions",
+        "status": "maintained",
+        "os_min": "3.28",
+        "os_max": "3.30",
+        "os_constraints": [
+          {
+            "version": "3.28",
+            "operator": ">="
+          },
+          {
+            "version": "3.30",
+            "operator": "<"
+          }
+        ],
+        "devices": [
+          "rm1",
+          "rm2",
+          "rmpp",
+          "rmppm",
+          "rmppmove",
+          "rmppure"
+        ],
+        "depends": [
+          "qt-resource-rebuilder"
+        ],
+        "conflicts": [],
+        "provides": [],
+        "arch": [
+          "aarch64",
+          "armv7"
+        ],
+        "modifies_system": false,
+        "auto_install": false,
+        "released": "2026-12-16T21:41:02Z",
+        "origin": "uncompress-dock",
+        "readmeurl": "https://raw.githubusercontent.com/NohamR/xovi-qmd-extensions/1325cde71ed692f33b0d5d7518f0a0b32e6b4c58/README.md",
         "donateurl": null,
         "changelogurl": null,
         "first_released": "2026-04-02T17:45:00Z"
@@ -32587,5 +32782,5 @@
       }
     }
   },
-  "generated": "2026-12-15T23:01:46Z"
+  "generated": "2026-12-16T21:42:19Z"
 }
