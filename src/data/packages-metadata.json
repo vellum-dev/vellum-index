@@ -3081,7 +3081,7 @@
         "auto_install": false,
         "released": "2026-06-25T14:07:16Z",
         "origin": "collapse-toolbar-on-open",
-        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/3bae56d51fd4f14b4bde87f2cfbc292af25ae9f6/README.md#collapsetoolbaronopen",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#collapsetoolbaronopen",
         "donateurl": "https://buymeacoffee.com/afaraci",
         "changelogurl": null,
         "first_released": "2026-06-25T14:07:16Z"
@@ -3129,7 +3129,55 @@
         "auto_install": false,
         "released": "2026-11-17T22:59:35Z",
         "origin": "collapse-toolbar-on-open",
-        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/3bae56d51fd4f14b4bde87f2cfbc292af25ae9f6/README.md#collapsetoolbaronopen",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#collapsetoolbaronopen",
+        "donateurl": "https://buymeacoffee.com/afaraci",
+        "changelogurl": null,
+        "first_released": "2026-06-25T14:07:16Z"
+      },
+      "1.1.1-r0": {
+        "pkgdesc": "Opens every document with the toolbar collapsed",
+        "upstream_author": "alefaraci",
+        "maintainer": "Alessio Faraci <contact@afaraci.com>",
+        "categories": [
+          "ui"
+        ],
+        "license": "GPL-3.0-only",
+        "url": "https://github.com/alefaraci/xovi-qmd-extensions",
+        "status": "maintained",
+        "os_min": "3.29",
+        "os_max": "3.30",
+        "os_constraints": [
+          {
+            "version": "3.29",
+            "operator": ">="
+          },
+          {
+            "version": "3.30",
+            "operator": "<"
+          }
+        ],
+        "devices": [
+          "rm1",
+          "rm2",
+          "rmpp",
+          "rmppm",
+          "rmppmove",
+          "rmppure"
+        ],
+        "depends": [
+          "qt-resource-rebuilder"
+        ],
+        "conflicts": [],
+        "provides": [],
+        "arch": [
+          "aarch64",
+          "armv7"
+        ],
+        "modifies_system": false,
+        "auto_install": false,
+        "released": "2026-12-18T16:11:17Z",
+        "origin": "collapse-toolbar-on-open",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#collapsetoolbaronopen",
         "donateurl": "https://buymeacoffee.com/afaraci",
         "changelogurl": null,
         "first_released": "2026-06-25T14:07:16Z"
@@ -4318,7 +4366,7 @@
         "auto_install": false,
         "released": "2026-07-14T14:58:20Z",
         "origin": "dictionary-wiki-translator",
-        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/3bae56d51fd4f14b4bde87f2cfbc292af25ae9f6/README.md#dictionary",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#dictionary",
         "donateurl": "https://buymeacoffee.com/afaraci",
         "changelogurl": null,
         "first_released": "2026-07-14T14:58:20Z"
@@ -4367,7 +4415,7 @@
         "auto_install": false,
         "released": "2026-07-20T16:42:06Z",
         "origin": "dictionary-wiki-translator",
-        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/3bae56d51fd4f14b4bde87f2cfbc292af25ae9f6/README.md#dictionary",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#dictionary",
         "donateurl": "https://buymeacoffee.com/afaraci",
         "changelogurl": null,
         "first_released": "2026-07-14T14:58:20Z"
@@ -4416,7 +4464,56 @@
         "auto_install": false,
         "released": "2026-11-17T22:59:36Z",
         "origin": "dictionary-wiki-translator",
-        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/3bae56d51fd4f14b4bde87f2cfbc292af25ae9f6/README.md#dictionary",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#dictionary",
+        "donateurl": "https://buymeacoffee.com/afaraci",
+        "changelogurl": null,
+        "first_released": "2026-07-14T14:58:20Z"
+      },
+      "1.1.1-r0": {
+        "pkgdesc": "Adds integrated dictionary, Wikipedia, and translation capabilities for PDFs and EPUBs",
+        "upstream_author": "alefaraci",
+        "maintainer": "Alessio Faraci <contact@afaraci.com>",
+        "categories": [
+          "ui"
+        ],
+        "license": "GPL-3.0-only",
+        "url": "https://github.com/alefaraci/xovi-qmd-extensions",
+        "status": "maintained",
+        "os_min": "3.29",
+        "os_max": "3.30",
+        "os_constraints": [
+          {
+            "version": "3.29",
+            "operator": ">="
+          },
+          {
+            "version": "3.30",
+            "operator": "<"
+          }
+        ],
+        "devices": [
+          "rm1",
+          "rm2",
+          "rmpp",
+          "rmppm",
+          "rmppmove",
+          "rmppure"
+        ],
+        "depends": [
+          "qt-resource-rebuilder",
+          "qt-command-executor"
+        ],
+        "conflicts": [],
+        "provides": [],
+        "arch": [
+          "aarch64",
+          "armv7"
+        ],
+        "modifies_system": false,
+        "auto_install": false,
+        "released": "2026-12-18T16:11:19Z",
+        "origin": "dictionary-wiki-translator",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#dictionary",
         "donateurl": "https://buymeacoffee.com/afaraci",
         "changelogurl": null,
         "first_released": "2026-07-14T14:58:20Z"
@@ -4828,7 +4925,7 @@
         "auto_install": false,
         "released": "2026-06-25T14:10:33Z",
         "origin": "dock-buttons",
-        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/3bae56d51fd4f14b4bde87f2cfbc292af25ae9f6/README.md#dockbuttons",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#dockbuttons",
         "donateurl": "https://buymeacoffee.com/afaraci",
         "changelogurl": null,
         "first_released": "2026-06-25T14:10:33Z"
@@ -4878,7 +4975,57 @@
         "auto_install": false,
         "released": "2026-11-17T22:59:37Z",
         "origin": "dock-buttons",
-        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/3bae56d51fd4f14b4bde87f2cfbc292af25ae9f6/README.md#dockbuttons",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#dockbuttons",
+        "donateurl": "https://buymeacoffee.com/afaraci",
+        "changelogurl": null,
+        "first_released": "2026-06-25T14:10:33Z"
+      },
+      "1.1.1-r0": {
+        "pkgdesc": "Adds My Files / Favorites / Tags / Trash shortcut buttons to the homepage dock",
+        "upstream_author": "alefaraci",
+        "maintainer": "Alessio Faraci <contact@afaraci.com>",
+        "categories": [
+          "ui"
+        ],
+        "license": "GPL-3.0-only",
+        "url": "https://github.com/alefaraci/xovi-qmd-extensions",
+        "status": "maintained",
+        "os_min": "3.29",
+        "os_max": "3.30",
+        "os_constraints": [
+          {
+            "version": "3.29",
+            "operator": ">="
+          },
+          {
+            "version": "3.30",
+            "operator": "<"
+          }
+        ],
+        "devices": [
+          "rm1",
+          "rm2",
+          "rmpp",
+          "rmppm",
+          "rmppmove",
+          "rmppure"
+        ],
+        "depends": [
+          "qt-resource-rebuilder"
+        ],
+        "conflicts": [
+          "fav-tag-button"
+        ],
+        "provides": [],
+        "arch": [
+          "aarch64",
+          "armv7"
+        ],
+        "modifies_system": false,
+        "auto_install": false,
+        "released": "2026-12-18T16:11:20Z",
+        "origin": "dock-buttons",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#dockbuttons",
         "donateurl": "https://buymeacoffee.com/afaraci",
         "changelogurl": null,
         "first_released": "2026-06-25T14:10:33Z"
@@ -6287,7 +6434,7 @@
         "auto_install": false,
         "released": "2026-06-25T14:07:19Z",
         "origin": "faster-page-labels",
-        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/3bae56d51fd4f14b4bde87f2cfbc292af25ae9f6/README.md#fasterpagelabels",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#fasterpagelabels",
         "donateurl": "https://buymeacoffee.com/afaraci",
         "changelogurl": null,
         "first_released": "2026-06-25T14:07:19Z"
@@ -6335,7 +6482,55 @@
         "auto_install": false,
         "released": "2026-11-17T22:59:39Z",
         "origin": "faster-page-labels",
-        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/3bae56d51fd4f14b4bde87f2cfbc292af25ae9f6/README.md#fasterpagelabels",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#fasterpagelabels",
+        "donateurl": "https://buymeacoffee.com/afaraci",
+        "changelogurl": null,
+        "first_released": "2026-06-25T14:07:19Z"
+      },
+      "1.1.1-r0": {
+        "pkgdesc": "Auto-hides the page-number label ~1.25s after a page turn",
+        "upstream_author": "alefaraci",
+        "maintainer": "Alessio Faraci <contact@afaraci.com>",
+        "categories": [
+          "ui"
+        ],
+        "license": "GPL-3.0-only",
+        "url": "https://github.com/alefaraci/xovi-qmd-extensions",
+        "status": "maintained",
+        "os_min": "3.29",
+        "os_max": "3.30",
+        "os_constraints": [
+          {
+            "version": "3.29",
+            "operator": ">="
+          },
+          {
+            "version": "3.30",
+            "operator": "<"
+          }
+        ],
+        "devices": [
+          "rm1",
+          "rm2",
+          "rmpp",
+          "rmppm",
+          "rmppmove",
+          "rmppure"
+        ],
+        "depends": [
+          "qt-resource-rebuilder"
+        ],
+        "conflicts": [],
+        "provides": [],
+        "arch": [
+          "aarch64",
+          "armv7"
+        ],
+        "modifies_system": false,
+        "auto_install": false,
+        "released": "2026-12-18T16:11:23Z",
+        "origin": "faster-page-labels",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#fasterpagelabels",
         "donateurl": "https://buymeacoffee.com/afaraci",
         "changelogurl": null,
         "first_released": "2026-06-25T14:07:19Z"
@@ -6385,7 +6580,7 @@
         "auto_install": false,
         "released": "2026-06-25T12:44:50Z",
         "origin": "faster-scroll-bar",
-        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/3bae56d51fd4f14b4bde87f2cfbc292af25ae9f6/README.md#fasterscrollbar",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#fasterscrollbar",
         "donateurl": "https://buymeacoffee.com/afaraci",
         "changelogurl": null,
         "first_released": "2026-06-25T12:44:50Z"
@@ -6433,7 +6628,55 @@
         "auto_install": false,
         "released": "2026-11-17T22:59:39Z",
         "origin": "faster-scroll-bar",
-        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/3bae56d51fd4f14b4bde87f2cfbc292af25ae9f6/README.md#fasterscrollbar",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#fasterscrollbar",
+        "donateurl": "https://buymeacoffee.com/afaraci",
+        "changelogurl": null,
+        "first_released": "2026-06-25T12:44:50Z"
+      },
+      "1.1.1-r0": {
+        "pkgdesc": "Auto-hides the document scrollbar ~0.35s after you stop scrolling",
+        "upstream_author": "alefaraci",
+        "maintainer": "Alessio Faraci <contact@afaraci.com>",
+        "categories": [
+          "ui"
+        ],
+        "license": "GPL-3.0-only",
+        "url": "https://github.com/alefaraci/xovi-qmd-extensions",
+        "status": "maintained",
+        "os_min": "3.29",
+        "os_max": "3.30",
+        "os_constraints": [
+          {
+            "version": "3.29",
+            "operator": ">="
+          },
+          {
+            "version": "3.30",
+            "operator": "<"
+          }
+        ],
+        "devices": [
+          "rm1",
+          "rm2",
+          "rmpp",
+          "rmppm",
+          "rmppmove",
+          "rmppure"
+        ],
+        "depends": [
+          "qt-resource-rebuilder"
+        ],
+        "conflicts": [],
+        "provides": [],
+        "arch": [
+          "aarch64",
+          "armv7"
+        ],
+        "modifies_system": false,
+        "auto_install": false,
+        "released": "2026-12-18T16:11:23Z",
+        "origin": "faster-scroll-bar",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#fasterscrollbar",
         "donateurl": "https://buymeacoffee.com/afaraci",
         "changelogurl": null,
         "first_released": "2026-06-25T12:44:50Z"
@@ -9818,7 +10061,7 @@
         "auto_install": false,
         "released": "2026-06-25T14:04:34Z",
         "origin": "force-wide-column",
-        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/3bae56d51fd4f14b4bde87f2cfbc292af25ae9f6/README.md#forcewidecolumn",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#forcewidecolumn",
         "donateurl": "https://buymeacoffee.com/afaraci",
         "changelogurl": null,
         "first_released": "2026-06-25T14:04:34Z"
@@ -9866,7 +10109,55 @@
         "auto_install": false,
         "released": "2026-11-17T22:59:43Z",
         "origin": "force-wide-column",
-        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/3bae56d51fd4f14b4bde87f2cfbc292af25ae9f6/README.md#forcewidecolumn",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#forcewidecolumn",
+        "donateurl": "https://buymeacoffee.com/afaraci",
+        "changelogurl": null,
+        "first_released": "2026-06-25T14:04:34Z"
+      },
+      "1.1.1-r0": {
+        "pkgdesc": "Forces a note's typed text to the Wide column on open, including existing notes",
+        "upstream_author": "alefaraci",
+        "maintainer": "Alessio Faraci <contact@afaraci.com>",
+        "categories": [
+          "ui"
+        ],
+        "license": "GPL-3.0-only",
+        "url": "https://github.com/alefaraci/xovi-qmd-extensions",
+        "status": "maintained",
+        "os_min": "3.29",
+        "os_max": "3.30",
+        "os_constraints": [
+          {
+            "version": "3.29",
+            "operator": ">="
+          },
+          {
+            "version": "3.30",
+            "operator": "<"
+          }
+        ],
+        "devices": [
+          "rm1",
+          "rm2",
+          "rmpp",
+          "rmppm",
+          "rmppmove",
+          "rmppure"
+        ],
+        "depends": [
+          "qt-resource-rebuilder"
+        ],
+        "conflicts": [],
+        "provides": [],
+        "arch": [
+          "aarch64",
+          "armv7"
+        ],
+        "modifies_system": false,
+        "auto_install": false,
+        "released": "2026-12-18T16:11:30Z",
+        "origin": "force-wide-column",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#forcewidecolumn",
         "donateurl": "https://buymeacoffee.com/afaraci",
         "changelogurl": null,
         "first_released": "2026-06-25T14:04:34Z"
@@ -10297,7 +10588,7 @@
         "auto_install": false,
         "released": "2026-06-25T13:59:53Z",
         "origin": "gestik",
-        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/3bae56d51fd4f14b4bde87f2cfbc292af25ae9f6/README.md#gestik",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#gestik",
         "donateurl": "https://buymeacoffee.com/afaraci",
         "changelogurl": null,
         "first_released": "2026-06-25T13:59:53Z"
@@ -10351,7 +10642,7 @@
         "auto_install": false,
         "released": "2026-07-08T15:49:36Z",
         "origin": "gestik",
-        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/3bae56d51fd4f14b4bde87f2cfbc292af25ae9f6/README.md#gestik",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#gestik",
         "donateurl": "https://buymeacoffee.com/afaraci",
         "changelogurl": null,
         "first_released": "2026-06-25T13:59:53Z"
@@ -10405,7 +10696,7 @@
         "auto_install": false,
         "released": "2026-07-14T19:19:28Z",
         "origin": "gestik",
-        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/3bae56d51fd4f14b4bde87f2cfbc292af25ae9f6/README.md#gestik",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#gestik",
         "donateurl": "https://buymeacoffee.com/afaraci",
         "changelogurl": null,
         "first_released": "2026-06-25T13:59:53Z"
@@ -10459,7 +10750,7 @@
         "auto_install": false,
         "released": "2026-07-20T16:42:12Z",
         "origin": "gestik",
-        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/3bae56d51fd4f14b4bde87f2cfbc292af25ae9f6/README.md#gestik",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#gestik",
         "donateurl": "https://buymeacoffee.com/afaraci",
         "changelogurl": null,
         "first_released": "2026-06-25T13:59:53Z"
@@ -10513,7 +10804,61 @@
         "auto_install": false,
         "released": "2026-11-17T22:59:44Z",
         "origin": "gestik",
-        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/3bae56d51fd4f14b4bde87f2cfbc292af25ae9f6/README.md#gestik",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#gestik",
+        "donateurl": "https://buymeacoffee.com/afaraci",
+        "changelogurl": null,
+        "first_released": "2026-06-25T13:59:53Z"
+      },
+      "1.2.1-r0": {
+        "pkgdesc": "Configurable multi-finger gestures for tool switching or action you want",
+        "upstream_author": "alefaraci",
+        "maintainer": "Alessio Faraci <contact@afaraci.com>",
+        "categories": [
+          "ui"
+        ],
+        "license": "GPL-3.0-only",
+        "url": "https://github.com/alefaraci/xovi-qmd-extensions",
+        "status": "maintained",
+        "os_min": "3.29",
+        "os_max": "3.30",
+        "os_constraints": [
+          {
+            "version": "3.29",
+            "operator": ">="
+          },
+          {
+            "version": "3.30",
+            "operator": "<"
+          }
+        ],
+        "devices": [
+          "rm1",
+          "rm2",
+          "rmpp",
+          "rmppm",
+          "rmppmove",
+          "rmppure"
+        ],
+        "depends": [
+          "qt-resource-rebuilder"
+        ],
+        "conflicts": [
+          "four-finger-change-filter",
+          "gestures-document-drawer",
+          "gestures-fouzr",
+          "gestures-ingatellent",
+          "three-finger-swipe-to-reset-view"
+        ],
+        "provides": [],
+        "arch": [
+          "aarch64",
+          "armv7"
+        ],
+        "modifies_system": false,
+        "auto_install": false,
+        "released": "2026-12-18T16:11:31Z",
+        "origin": "gestik",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#gestik",
         "donateurl": "https://buymeacoffee.com/afaraci",
         "changelogurl": null,
         "first_released": "2026-06-25T13:59:53Z"
@@ -13441,7 +13786,7 @@
         "auto_install": false,
         "released": "2026-06-25T15:02:03Z",
         "origin": "hide-back-to-page-bar",
-        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/3bae56d51fd4f14b4bde87f2cfbc292af25ae9f6/README.md#hidebacktopagebar",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#hidebacktopagebar",
         "donateurl": "https://buymeacoffee.com/afaraci",
         "changelogurl": null,
         "first_released": "2026-06-25T15:02:03Z"
@@ -13491,7 +13836,57 @@
         "auto_install": false,
         "released": "2026-11-17T22:59:47Z",
         "origin": "hide-back-to-page-bar",
-        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/3bae56d51fd4f14b4bde87f2cfbc292af25ae9f6/README.md#hidebacktopagebar",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#hidebacktopagebar",
+        "donateurl": "https://buymeacoffee.com/afaraci",
+        "changelogurl": null,
+        "first_released": "2026-06-25T15:02:03Z"
+      },
+      "1.1.1-r0": {
+        "pkgdesc": "Hides the native Back-to-page-N bar shown after following a PDF hyperlink",
+        "upstream_author": "alefaraci",
+        "maintainer": "Alessio Faraci <contact@afaraci.com>",
+        "categories": [
+          "ui"
+        ],
+        "license": "GPL-3.0-only",
+        "url": "https://github.com/alefaraci/xovi-qmd-extensions",
+        "status": "maintained",
+        "os_min": "3.29",
+        "os_max": "3.30",
+        "os_constraints": [
+          {
+            "version": "3.29",
+            "operator": ">="
+          },
+          {
+            "version": "3.30",
+            "operator": "<"
+          }
+        ],
+        "devices": [
+          "rm1",
+          "rm2",
+          "rmpp",
+          "rmppm",
+          "rmppmove",
+          "rmppure"
+        ],
+        "depends": [
+          "qt-resource-rebuilder"
+        ],
+        "conflicts": [
+          "hide-hyperlink-back-button"
+        ],
+        "provides": [],
+        "arch": [
+          "aarch64",
+          "armv7"
+        ],
+        "modifies_system": false,
+        "auto_install": false,
+        "released": "2026-12-18T16:11:37Z",
+        "origin": "hide-back-to-page-bar",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#hidebacktopagebar",
         "donateurl": "https://buymeacoffee.com/afaraci",
         "changelogurl": null,
         "first_released": "2026-06-25T15:02:03Z"
@@ -14749,7 +15144,7 @@
         "auto_install": false,
         "released": "2026-06-25T14:05:36Z",
         "origin": "hide-title-quick-browse",
-        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/3bae56d51fd4f14b4bde87f2cfbc292af25ae9f6/README.md#hidetitlequickbrowse",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#hidetitlequickbrowse",
         "donateurl": "https://buymeacoffee.com/afaraci",
         "changelogurl": null,
         "first_released": "2026-06-25T14:05:36Z"
@@ -14797,7 +15192,55 @@
         "auto_install": false,
         "released": "2026-11-17T22:59:49Z",
         "origin": "hide-title-quick-browse",
-        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/3bae56d51fd4f14b4bde87f2cfbc292af25ae9f6/README.md#hidetitlequickbrowse",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#hidetitlequickbrowse",
+        "donateurl": "https://buymeacoffee.com/afaraci",
+        "changelogurl": null,
+        "first_released": "2026-06-25T14:05:36Z"
+      },
+      "1.1.1-r0": {
+        "pkgdesc": "Hides the document-title bar shown while the quick-browse page-slider is up",
+        "upstream_author": "alefaraci",
+        "maintainer": "Alessio Faraci <contact@afaraci.com>",
+        "categories": [
+          "ui"
+        ],
+        "license": "GPL-3.0-only",
+        "url": "https://github.com/alefaraci/xovi-qmd-extensions",
+        "status": "maintained",
+        "os_min": "3.29",
+        "os_max": "3.30",
+        "os_constraints": [
+          {
+            "version": "3.29",
+            "operator": ">="
+          },
+          {
+            "version": "3.30",
+            "operator": "<"
+          }
+        ],
+        "devices": [
+          "rm1",
+          "rm2",
+          "rmpp",
+          "rmppm",
+          "rmppmove",
+          "rmppure"
+        ],
+        "depends": [
+          "qt-resource-rebuilder"
+        ],
+        "conflicts": [],
+        "provides": [],
+        "arch": [
+          "aarch64",
+          "armv7"
+        ],
+        "modifies_system": false,
+        "auto_install": false,
+        "released": "2026-12-18T16:11:40Z",
+        "origin": "hide-title-quick-browse",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#hidetitlequickbrowse",
         "donateurl": "https://buymeacoffee.com/afaraci",
         "changelogurl": null,
         "first_released": "2026-06-25T14:05:36Z"
@@ -17587,7 +18030,7 @@
         "auto_install": false,
         "released": "2026-06-25T14:14:05Z",
         "origin": "link-from-selection",
-        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/f022e927ce6dfdd2ba5fe4615eeb3791328d3069/README.md#linkfromselection",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#linkfromselection",
         "donateurl": "https://buymeacoffee.com/afaraci",
         "changelogurl": null,
         "first_released": "2026-06-25T14:14:05Z"
@@ -17637,7 +18080,7 @@
         "auto_install": false,
         "released": "2026-07-09T18:14:04Z",
         "origin": "link-from-selection",
-        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/f022e927ce6dfdd2ba5fe4615eeb3791328d3069/README.md#linkfromselection",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#linkfromselection",
         "donateurl": "https://buymeacoffee.com/afaraci",
         "changelogurl": null,
         "first_released": "2026-06-25T14:14:05Z"
@@ -17687,7 +18130,7 @@
         "auto_install": false,
         "released": "2026-09-11T13:28:07Z",
         "origin": "link-from-selection",
-        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/f022e927ce6dfdd2ba5fe4615eeb3791328d3069/README.md#linkfromselection",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#linkfromselection",
         "donateurl": "https://buymeacoffee.com/afaraci",
         "changelogurl": null,
         "first_released": "2026-06-25T14:14:05Z"
@@ -17737,7 +18180,7 @@
         "auto_install": false,
         "released": "2026-09-15T12:38:51Z",
         "origin": "link-from-selection",
-        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/f022e927ce6dfdd2ba5fe4615eeb3791328d3069/README.md#linkfromselection",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#linkfromselection",
         "donateurl": "https://buymeacoffee.com/afaraci",
         "changelogurl": null,
         "first_released": "2026-06-25T14:14:05Z"
@@ -17787,7 +18230,57 @@
         "auto_install": false,
         "released": "2026-11-17T22:59:54Z",
         "origin": "link-from-selection",
-        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/f022e927ce6dfdd2ba5fe4615eeb3791328d3069/README.md#linkfromselection",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#linkfromselection",
+        "donateurl": "https://buymeacoffee.com/afaraci",
+        "changelogurl": null,
+        "first_released": "2026-06-25T14:14:05Z"
+      },
+      "1.2.3-r0": {
+        "pkgdesc": "On-page links from a lasso selection: jump to a page in this or another document",
+        "upstream_author": "alefaraci",
+        "maintainer": "Alessio Faraci <contact@afaraci.com>",
+        "categories": [
+          "ui"
+        ],
+        "license": "GPL-3.0-only",
+        "url": "https://github.com/alefaraci/xovi-qmd-extensions",
+        "status": "maintained",
+        "os_min": "3.29",
+        "os_max": "3.30",
+        "os_constraints": [
+          {
+            "version": "3.29",
+            "operator": ">="
+          },
+          {
+            "version": "3.30",
+            "operator": "<"
+          }
+        ],
+        "devices": [
+          "rm1",
+          "rm2",
+          "rmpp",
+          "rmppm",
+          "rmppmove",
+          "rmppure"
+        ],
+        "depends": [
+          "qt-resource-rebuilder"
+        ],
+        "conflicts": [
+          "convert-to-text-remover"
+        ],
+        "provides": [],
+        "arch": [
+          "aarch64",
+          "armv7"
+        ],
+        "modifies_system": false,
+        "auto_install": false,
+        "released": "2026-12-18T16:11:47Z",
+        "origin": "link-from-selection",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#linkfromselection",
         "donateurl": "https://buymeacoffee.com/afaraci",
         "changelogurl": null,
         "first_released": "2026-06-25T14:14:05Z"
@@ -18890,7 +19383,7 @@
         "auto_install": false,
         "released": "2026-06-25T14:11:59Z",
         "origin": "nav-history",
-        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/3bae56d51fd4f14b4bde87f2cfbc292af25ae9f6/README.md#navhistory",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#navhistory",
         "donateurl": "https://buymeacoffee.com/afaraci",
         "changelogurl": null,
         "first_released": "2026-06-25T14:11:59Z"
@@ -18938,7 +19431,7 @@
         "auto_install": false,
         "released": "2026-07-14T19:34:47Z",
         "origin": "nav-history",
-        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/3bae56d51fd4f14b4bde87f2cfbc292af25ae9f6/README.md#navhistory",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#navhistory",
         "donateurl": "https://buymeacoffee.com/afaraci",
         "changelogurl": null,
         "first_released": "2026-06-25T14:11:59Z"
@@ -18986,7 +19479,55 @@
         "auto_install": false,
         "released": "2026-11-17T22:59:55Z",
         "origin": "nav-history",
-        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/3bae56d51fd4f14b4bde87f2cfbc292af25ae9f6/README.md#navhistory",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#navhistory",
+        "donateurl": "https://buymeacoffee.com/afaraci",
+        "changelogurl": null,
+        "first_released": "2026-06-25T14:11:59Z"
+      },
+      "1.2.1-r0": {
+        "pkgdesc": "Back & Forward navigation through your visited-page history",
+        "upstream_author": "alefaraci",
+        "maintainer": "Alessio Faraci <contact@afaraci.com>",
+        "categories": [
+          "ui"
+        ],
+        "license": "GPL-3.0-only",
+        "url": "https://github.com/alefaraci/xovi-qmd-extensions",
+        "status": "maintained",
+        "os_min": "3.29",
+        "os_max": "3.30",
+        "os_constraints": [
+          {
+            "version": "3.29",
+            "operator": ">="
+          },
+          {
+            "version": "3.30",
+            "operator": "<"
+          }
+        ],
+        "devices": [
+          "rm1",
+          "rm2",
+          "rmpp",
+          "rmppm",
+          "rmppmove",
+          "rmppure"
+        ],
+        "depends": [
+          "qt-resource-rebuilder"
+        ],
+        "conflicts": [],
+        "provides": [],
+        "arch": [
+          "aarch64",
+          "armv7"
+        ],
+        "modifies_system": false,
+        "auto_install": false,
+        "released": "2026-12-18T16:11:50Z",
+        "origin": "nav-history",
+        "readmeurl": "https://raw.githubusercontent.com/alefaraci/xovi-qmd-extensions/b101dfad48b60614c1d086a7bd0354ada9faf353/README.md#navhistory",
         "donateurl": "https://buymeacoffee.com/afaraci",
         "changelogurl": null,
         "first_released": "2026-06-25T14:11:59Z"
@@ -32782,5 +33323,5 @@
       }
     }
   },
-  "generated": "2026-12-16T21:42:19Z"
+  "generated": "2026-12-18T16:13:52Z"
 }
